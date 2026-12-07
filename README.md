@@ -3,6 +3,8 @@
 A memory game (card matching) for two players, built as a web app with
 TypeScript, semantic HTML and SCSS. Retraining project.
 
+**🔗 Live demo:** https://cristianjaraba.github.io/Memory/
+
 Two players share one screen and take turns. Whoever turns over a matching
 pair scores a point and stays on turn; a wrong guess hands the turn to the
 other player. The round ends when the last pair is off the board.
